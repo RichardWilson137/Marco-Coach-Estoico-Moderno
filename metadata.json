@@ -1,0 +1,7 @@
+{
+  "name": "Marco Coach Estoico",
+  "description": "Una aplicación interactiva de voz basada en el libro 'Manual Estoico Moderno' para conversaciones en tiempo real sobre estoicismo clásico, alquimia espiritual y consciencia cósmica.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
